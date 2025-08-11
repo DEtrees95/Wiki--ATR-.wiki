@@ -1,4 +1,4 @@
-## Grenadier
+## Grenadier (Granate)
 Der Grenadier ist ein Hochstapler, der Rauchgranaten werfen kann.\
 Während des Spiels hat der Grenadier die Möglichkeit, eine Rauchgranate zu werfen, die die Crewmitglieder so blendet, dass sie nichts sehen können.
 
