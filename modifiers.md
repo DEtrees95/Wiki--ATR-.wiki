@@ -1,5 +1,3 @@
-Alles klar, hier ist die deutsche Übersetzung deines Textes, wobei die englischen Namen beibehalten und die Anweisungen befolgt wurden:
-
 ## Bait (Köder)
 **Angewandt auf: Crewmates**\
 Das Töten des Bait führt dazu, dass der Killer automatisch einen Selbstreport auslöst.
