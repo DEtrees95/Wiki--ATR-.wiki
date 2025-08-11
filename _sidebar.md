@@ -4,7 +4,7 @@
 
 ## 🎭 Rollen
 
-- [👨‍🚀 Crewmate](Roles---Crewmate)
+- [👨‍🚀 Crewmate](Roles-Crewmate)
 - [🕵️‍♂️ Imposter](Roles---Imposter)
 - [⚖️ Neutral (WIP)](Roles---Neutral-(Work-in-Progress-60%25))
 
