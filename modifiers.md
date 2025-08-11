@@ -1,339 +1,340 @@
-## Bait
-**Applied to: Crewmates**\
-Killing the Bait makes the killer auto self-report.
+Alles klar, hier ist die deutsche Übersetzung deines Textes, wobei die englischen Namen beibehalten und die Anweisungen befolgt wurden:
 
-**Game Options**
-| Name | Description | Type | Default |
+## Bait (Köder)
+**Angewandt auf: Crewmates**\
+Das Töten des Bait führt dazu, dass der Killer automatisch einen Selbstreport auslöst.
+
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Bait | The percentage probability of the Bait appearing | Percentage | 50% |
-| Bait Minimum Delay | The minimum time the killer of the Bait reports the body | Time | 0s |
-| Bait Maximum Delay | The maximum time the killer of the Bait reports the body | Time | 1s |
+| Bait | Die prozentuale Wahrscheinlichkeit, dass Bait erscheint | Prozentsatz | 50 % |
+| Bait Minimum Delay | Die minimale Zeit, die der Killer des Bait hat, um den Report auszulösen | Zeit | 0s |
+| Bait Maximum Delay | Die maximale Zeit, die der Killer des Bait hat, um den Report auszulösen | Zeit | 1s |
 
------------------------
-## Diseased
-**Applied to: Crewmates**\
-Killing the Diseased triples the killer's Kill cooldown.
+---
+## Diseased (Krank)
+**Angewandt auf: Crewmates**\
+Das Töten des Diseased verdreifacht den Kill-Cooldown des Killers.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Diseased | The percentage probability of the Diseased appearing | Percentage | 50% |
-| Kill Multiplier | How much the Kill Cooldown of the Impostor is increased by | Factor | 3x |
+| Diseased | Die prozentuale Wahrscheinlichkeit, dass Diseased erscheint | Prozentsatz | 50 % |
+| Kill Multiplier | Um wie viel sich der Kill-Cooldown des Impostors erhöht | Faktor | 3x |
 
------------------------
-## Torch
-**Applied to: Crewmates**\
-The Torch's vision doesn't get reduced when the lights are sabotaged.
+---
+## Torch (Fackel)
+**Angewandt auf: Crewmates**\
+Die Sicht des Torch wird nicht verringert, wenn die Lichter sabotiert sind.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Torch | The percentage probability of the Torch appearing | Percentage | 50% |
+| Torch | Die prozentuale Wahrscheinlichkeit, dass Torch erscheint | Prozentsatz | 50 % |
 
------------------------
+---
 ## Multitasker
-**Applied to: Crewmates**\
-A player with this modifier can see through all task, consoles and door minigames.
+**Angewandt auf: Crewmates**\
+Ein Spieler mit diesem Modifier kann alle Aufgaben, Konsolen und Türen-Minispiele durchschauen.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Multitasker | The percentage probability of the Multitasker appearing | Percentage | 50% |
-| Multitasker Alpha | The percentage opacity of all minigames | Percentage | 50% |
+| Multitasker | Die prozentuale Wahrscheinlichkeit, dass Multitasker erscheint | Prozentsatz | 50 % |
+| Multitasker Alpha | Die prozentuale Deckkraft aller Minispiele | Prozentsatz | 50 % |
 
------------------------
+---
 ## Blind
-**Applied to: Crewmates**\
-The Blind's report button does not light up.
+**Angewandt auf: Crewmates**\
+Die Report-Taste des Blind leuchtet nicht auf.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Blind | The percentage probability of the Blind appearing | Percentage | 50% |
+| Blind | Die prozentuale Wahrscheinlichkeit, dass Blind erscheint | Prozentsatz | 50 % |
 
------------------------
-## Swapper
-**Applied to: Crewmates**\
-The Swapper is a modifier that allows the crewmate to swap the votes on 2 players during a meeting.\
-All the votes for the first player will instead be counted towards the second player and vice versa.
+---
+## Swapper (Tauscher)
+**Angewandt auf: Crewmates**\
+Der Swapper ist ein Modifier, der es dem Crewmate ermöglicht, die Stimmen von 2 Spielern während eines Meetings zu tauschen.\
+Alle Stimmen für den ersten Spieler werden stattdessen für den zweiten Spieler gezählt und umgekehrt.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Swapper | The percentage probability of the Swapper appearing | Percentage | 50% |
-| Swapper Can Button | Whether the Swapper Can Press the Button | Toggle | True |
-| Swap After Voting | Swapper Can Swap After Voting | Toggle | True |
+| Swapper | Die prozentuale Wahrscheinlichkeit, dass Swapper erscheint | Prozentsatz | 50 % |
+| Swapper Can Button | Ob der Swapper den Notfall-Button drücken kann | Umschalter | True |
+| Swap After Voting | Kann der Swapper nach der Abstimmung tauschen | Umschalter | True |
 
------------------------
-## Drunk
-**Applied to: All**\
-The Drunk's controls are inverted.
+---
+## Drunk (Betrunken)
+**Angewandt auf: All**\
+Die Steuerung des Drunk ist invertiert.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Drunk | The percentage probability of the Drunk appearing | Percentage | 50% |
-| Round Limit | The number of rounds the drunk affect lasts for | Number | 2 |
+| Drunk | Die prozentuale Wahrscheinlichkeit, dass Drunk erscheint | Prozentsatz | 50 % |
+| Round Limit | Die Anzahl der Runden, für die der Effekt des Drunk anhält | Anzahl | 2 |
 
------------------------
+---
 ## Button Barry
-**Applied to: All**\
-Button Barry has the ability to call a meeting from anywhere on the map, even during sabotages.
-They have the same amount of meetings as a regular player.
+**Angewandt auf: All**\
+Button Barry hat die Fähigkeit, von überall auf der Karte ein Meeting einzuberufen, sogar während Sabotagen.\
+Er hat die gleiche Anzahl an Meetings wie ein normaler Spieler.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Button Barry | The percentage probability of Button Barry appearing | Percentage | 50% |
-| Enabled After Round | The button can only be used after this number of rounds | Number | 2 |
+| Button Barry | Die prozentuale Wahrscheinlichkeit, dass Button Barry erscheint | Prozentsatz | 50 % |
+| Enabled After Round | Der Button kann erst nach dieser Anzahl von Runden verwendet werden | Anzahl | 2 |
 
------------------------
+---
 ## Flash
-**Applied to: All**\
-The Flash travels at twice the speed of a normal player.
+**Angewandt auf: All**\
+Der Flash bewegt sich mit der doppelten Geschwindigkeit eines normalen Spielers.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Flash | The percentage probability of the Flash appearing | Percentage | 50% |
-| Speed | How fast the Flash moves in comparison to normal | Factor | 1.25x |
+| Flash | Die prozentuale Wahrscheinlichkeit, dass Flash erscheint | Prozentsatz | 50 % |
+| Speed | Wie schnell sich der Flash im Vergleich zu einem normalen Spieler bewegt | Faktor | 1.25x |
 
------------------------
-## Giant
-**Applied to: All**\
-The Giant is a gigantic Crewmate, that has a decreased walk speed.
+---
+## Giant (Riese)
+**Angewandt auf: All**\
+Der Giant ist ein riesiger Crewmate, der eine verringerte Laufgeschwindigkeit hat.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Giant | The percentage probability of the Giant appearing | Percentage | 50% |
-| Speed | How fast the Giant moves in comparison to normal | Factor | 0.75x |
+| Giant | Die prozentuale Wahrscheinlichkeit, dass Giant erscheint | Prozentsatz | 50 % |
+| Speed | Wie schnell sich der Giant im Vergleich zu einem normalen Spieler bewegt | Faktor | 0.75x |
 
------------------------
-## Lovers
-**Applied to: All**\
-The Lovers are two players who are linked together.\
-These two players get picked randomly between Crewmates and Impostors.\
-They gain the primary objective to stay alive together.\
-If they are both among the last 3 players, they win.\
-In order to so, they gain access to a private chat, only visible by them in between meetings.\
-However, they can also win with their respective team, hence why the Lovers do not know the role of the other lover.
+---
+## Lovers (Liebende)
+**Angewandt auf: All**\
+Die Lovers sind zwei Spieler, die miteinander verbunden sind.\
+Diese beiden Spieler werden zufällig zwischen Crewmates und Impostors ausgewählt.\
+Ihr Hauptziel ist es, gemeinsam am Leben zu bleiben.\
+Wenn sie beide zu den letzten 3 Spielern gehören, gewinnen sie.\
+Dafür haben sie Zugriff auf einen privaten Chat, der nur für sie zwischen den Meetings sichtbar ist.\
+Sie können jedoch auch mit ihrem jeweiligen Team gewinnen, weshalb die Lovers die Rolle des anderen nicht kennen.
 
-The lovers have a second win condition: The lover that dies due to their partner being killed will become the Avenger in the next round.\
-The Avenger needs to kill the player responsbible for their lovers death for both Lovers to win. \
-The Avenger will be invisible to everyone until they come within a certain distance of their target.\
-An arrow will indicate to their target that the Avenger is coming for them.\
-If Avenger Activate Time is set to "After Meeting" the Avenger will spawn in a random unsealed vent.
+Die Lovers haben eine zweite Siegbedingung: Der Lover, der stirbt, weil sein Partner getötet wurde, wird in der nächsten Runde zum Avenger (Rächer).\
+Der Avenger muss den Spieler töten, der für den Tod seines Lovers verantwortlich ist, damit beide Lovers gewinnen.\
+Der Avenger ist für alle unsichtbar, bis er sich in einer bestimmten Entfernung zu seinem Ziel befindet.\
+Ein Pfeil zeigt dem Ziel an, dass der Avenger auf dem Weg zu ihm ist.\
+Wenn Avenger Activate Time auf „After Meeting“ eingestellt ist, spawnt der Avenger in einem zufälligen, unverschlossenen Vent.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Lovers | The percentage probability of the Lovers appearing | Percentage | 50% |
-| Both Lovers Die | Whether the other Lover automatically dies if the other does | Toggle | True |
-| Loving Impostor Probability | The chances of one lover being an Impostor | Percentage | 20% |
-| Neutral Roles Can Be Lovers | Whether a Lover can be a Neutral Role | Toggle | True |
-| Lovers Can Kill Each Other | Whether lovers can kill each other if they have a kill ability | Toggle | False |
-| Lovers Can Be Avenged | Lovers Can Be Avenged | Toggle | True |
-| Avenger Activate Time | Avenger Activate Time | Immediately / After Meeting | Immediately |
-| Avenger Kill Cooldown | Avenger Kill Cooldown | Time | 25s |
-| Avenger Reveal Distance | Avenger Reveal Distance | Number | 5 |
-| Avenger Update Interval | Avenger Arrow Update Interval | Time | 5s |
+| Lovers | Die prozentuale Wahrscheinlichkeit, dass Lovers erscheint | Prozentsatz | 50 % |
+| Both Lovers Die | Ob der andere Lover automatisch stirbt, wenn der eine stirbt | Umschalter | True |
+| Loving Impostor Probability | Die Wahrscheinlichkeit, dass ein Lover ein Impostor ist | Prozentsatz | 20 % |
+| Neutral Roles Can Be Lovers | Ob ein Lover eine neutrale Rolle sein kann | Umschalter | True |
+| Lovers Can Kill Each Other | Ob Lovers sich gegenseitig töten können, wenn sie eine Tötungsfähigkeit haben | Umschalter | False |
+| Lovers Can Be Avenged | Lovers können gerächt werden | Umschalter | True |
+| Avenger Activate Time | Avenger-Aktivierungszeit | Immediately / After Meeting | Immediately |
+| Avenger Kill Cooldown | Avenger-Kill-Cooldown | Zeit | 25s |
+| Avenger Reveal Distance | Avenger-Aufdeck-Distanz | Anzahl | 5 |
+| Avenger Update Interval | Avenger-Pfeil-Update-Intervall | Zeit | 5s |
 
------------------------
-## Sleuth
-**Applied to: All**\
-The Sleuth is a crewmate who gains knowledge from reporting dead bodies.\
-During meetings the Sleuth can see the roles of all players in which they've reported.
+---
+## Sleuth (Detektiv)
+**Angewandt auf: All**\
+Der Sleuth ist ein Crewmate, der Informationen erhält, wenn er Leichen meldet.\
+Während Meetings kann der Sleuth die Rollen aller Spieler sehen, die er gemeldet hat.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Sleuth | The percentage probability of the Sleuth appearing | Percentage | 50% |
+| Sleuth | Die prozentuale Wahrscheinlichkeit, dass Sleuth erscheint | Prozentsatz | 50 % |
 
------------------------
+---
 ## Tiebreaker
-**Applied to: All**\
-If any vote is a draw, the Tiebreaker's vote will go through.\
-If they voted another player, they will get voted out.\
-If the Tiebreaker is the Mayor, it applies to the Mayor's __first__ vote.
+**Angewandt auf: All**\
+Bei einem Unentschieden bei der Abstimmung wird die Stimme des Tiebreaker durchgesetzt.\
+Wenn er einen anderen Spieler gewählt hat, wird dieser hinausgeworfen.\
+Wenn der Tiebreaker der Bürgermeister (Mayor) ist, gilt dies für die **erste** Stimme des Bürgermeisters.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Tiebreaker | The percentage probability of the Tiebreaker appearing | Percentage | 50% |
+| Tiebreaker | Die prozentuale Wahrscheinlichkeit, dass Tiebreaker erscheint | Prozentsatz | 50 % |
 
------------------------
-## Bloody
-**Applied to: All**\
-If killed, the Bloody Modifier will leave a trail for x-seconds on their killer. The trail will have the color of the killed person. Impostor,
-Neutral or Crewmate roles can have this Modifier.
+---
+## Bloody (Blutig)
+**Angewandt auf: All**\
+Wenn er getötet wird, hinterlässt der Bloody Modifier für x-Sekunden eine Spur auf seinem Killer. Die Spur hat die Farbe der getöteten Person. Impostor-, Neutral- oder Crewmate-Rollen können diesen Modifier haben.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Bloody | The percentage probability of the Bloody appearing | Percentage | 50% |
-| Trail duration | The time before a blood splatter fades away | Time | 10s |
+| Bloody | Die prozentuale Wahrscheinlichkeit, dass Bloody erscheint | Prozentsatz | 50 % |
+| Trail duration | Die Zeit, bevor ein Blutspritzer verblasst | Zeit | 10s |
 
------------------------
+---
 ## VIP
-**Applied to: All**\
-Anyone can be affected by the VIP (Very Important Player) Modifier.\
-The VIP will show everyone when he dies with a flash.
+**Angewandt auf: All**\
+Jeder kann vom VIP (Very Important Player) Modifier betroffen sein.\
+Der VIP zeigt allen mit einem Aufleuchten, wenn er stirbt.
 
 Teams:
-- Impostor = Red
-- Neutral = Blue
-- Crewmate = Yellow
+- Impostor = Rot
+- Neutral = Blau
+- Crewmate = Gelb
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| VIP | The percentage probability of the VIP appearing | Percentage | 50% |
+| VIP | Die prozentuale Wahrscheinlichkeit, dass VIP erscheint | Prozentsatz | 50 % |
 
------------------------
-## Indomitable
-**Applied to: All**\
-A player with this modifier can not be assassinated in meeting.\
-A screen flash will indicate to both the assassin and the player when it has been tried.
+---
+## Indomitable (Unbezwingbar)
+**Angewandt auf: All**\
+Ein Spieler mit diesem Modifier kann in einem Meeting nicht ermordet werden.\
+Ein Bildschirmblitz zeigt sowohl dem Attentäter als auch dem Spieler an, wenn dies versucht wurde.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Indomitable | The percentage probability of the Indomitable appearing | Percentage | 50% |
+| Indomitable | Die prozentuale Wahrscheinlichkeit, dass Indomitable erscheint | Prozentsatz | 50 % |
 
------------------------
+---
 ## Radar
-**Applied to: All**\
-A player with this modifier has an arrow pointing to the closest player.
+**Angewandt auf: All**\
+Ein Spieler mit diesem Modifier hat einen Pfeil, der auf den nächsten Spieler zeigt.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Radar | The percentage probability of the Radar appearing | Percentage | 50% |
+| Radar | Die prozentuale Wahrscheinlichkeit, dass Radar erscheint | Prozentsatz | 50 % |
 
------------------------
+---
 ## Mini
-**Applied to: All**\
-The Mini's character is smaller and hence visible to everyone in the game.\
-The Mini cannot be killed until it turns 18 years old, however it can be voted out.
+**Angewandt auf: All**\
+Der Charakter des Mini ist kleiner und daher für alle im Spiel sichtbar.\
+Der Mini kann nicht getötet werden, bis er 18 Jahre alt wird, kann aber rausgewählt werden.
 **Impostor/Neutral Killer Mini:**
-- While growing up the kill cooldown is doubled. When it's fully grown up its kill cooldown is 2/3 of the default one.
-- If it gets thrown out of the ship, everything is fine.
+- Während er heranwächst, verdoppelt sich der Kill-Cooldown. Wenn er ausgewachsen ist, beträgt sein Kill-Cooldown 2/3 des Standard-Wertes.
+- Wenn er aus dem Schiff geworfen wird, ist alles in Ordnung.
 
 **Crewmate Mini:**
-- The Crewmate Mini aims to play out the strength its invincibility in the early game.
-- If it gets thrown out of the ship before it turns 18, everyone loses. So think twice before you vote out a Mini.
+- Der Crewmate Mini zielt darauf ab, die Stärke seiner Unbesiegbarkeit im frühen Spiel auszuspielen.
+- Wenn er rausgewählt wird, bevor er 18 wird, verlieren alle. Überlege also zweimal, bevor du einen Mini hinauswählst.
 
 **Neutral Mini:**
-- If it gets thrown out of the ship, everything is fine except for the Jester.
-- If the Jester Mini gets voted out the game will end in a Jester win.
+- Wenn er aus dem Schiff geworfen wird, ist alles in Ordnung, außer für den Jester.
+- Wenn der Jester Mini rausgewählt wird, endet das Spiel mit einem Jester-Sieg.
 
-**NOTE:**
-- If a Sheriff tries to kill the Mini before it's fully grown, nothing happens.
-- Any killer can kill the Impostor/Neutral Mini, but only if it's fully grown up.
-- If the Mini's primary role is guessed correctly, it dies like every other role and nothing further happens.
+**HINWEIS:**
+- Wenn ein Sheriff versucht, den Mini zu töten, bevor er ausgewachsen ist, passiert nichts.
+- Jeder Killer kann den Impostor/Neutral Mini töten, aber nur wenn er ausgewachsen ist.
+- Wenn die primäre Rolle des Mini richtig erraten wird, stirbt er wie jede andere Rolle und es passiert nichts weiter.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Mini | The percentage probability of the Mini appearing | Percentage | 50% |
-| Mini Grows Up In Meeting | Whether the mini grows up during a meeting | Toggle | False |
+| Mini | Die prozentuale Wahrscheinlichkeit, dass Mini erscheint | Prozentsatz | 50 % |
+| Mini Grows Up In Meeting | Ob der Mini während eines Meetings ausgewachsen ist | Umschalter | False |
 
------------------------
-## Chameleon
-**Applied to: All**\
-The Chameleon becomes (partially or fully) invisible when standing still for x-seconds (depends on the settings).\
+---
+## Chameleon (Chamäleon)
+**Angewandt auf: All**\
+Der Chameleon wird (teilweise oder vollständig) unsichtbar, wenn er für x-Sekunden stillsteht (abhängig von den Einstellungen).\
 \
-**NOTE**
-- You can use abilities while being invisible, only moving will make you visible again
+**HINWEIS**
+- Du kannst Fähigkeiten nutzen, während du unsichtbar bist; nur Bewegung macht dich wieder sichtbar.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Chameleon | The percentage probability of the Chameleon appearing | Percentage | 50% |
-| Time Until Fading Starts | Time Until Fading Starts | Time | 3s |
-| Fade Duration | Fade Duration | Time | 1s |
-| Minimum Visibility | Minimum Visibility | Factor | 0% |
+| Chameleon | Die prozentuale Wahrscheinlichkeit, dass Chameleon erscheint | Prozentsatz | 50 % |
+| Time Until Fading Starts | Zeit, bis das Verblassen beginnt | Zeit | 3s |
+| Fade Duration | Dauer des Verblassens | Zeit | 1s |
+| Minimum Visibility | Minimale Sichtbarkeit | Faktor | 0 % |
 
------------------------
+---
 ## EMP
-**Applied to: All**\
-EMP has the ability to reset the cooldowns of every ability of every player.
+**Angewandt auf: All**\
+Der EMP hat die Fähigkeit, die Cooldowns jeder Fähigkeit jedes Spielers zurückzusetzen.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| EMP | The percentage probability of the EMP appearing | Percentage | 50% |
-| Max Charges | The number of times the EMP can be used | Number | 3 |
+| EMP | Die prozentuale Wahrscheinlichkeit, dass EMP erscheint | Prozentsatz | 50 % |
+| Max Charges | Die Anzahl der Male, die der EMP verwendet werden kann | Anzahl | 3 |
 
------------------------
+---
 ## Professional
-**Applied to: Killers**\
-Professional is a killer only modifier that makes any dead body instantly disappear.\
-However if anyone else arrives within the radius of the kill the body is reported.
+**Angewandt auf: Killers**\
+Professional ist ein Killer-only-Modifier, der dazu führt, dass jede Leiche sofort verschwindet.\
+Wenn jedoch jemand anderes in den Radius des Kills kommt, wird die Leiche gemeldet.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Professional | The percentage probability of Professional appearing | Percentage | 50% |
+| Professional | Die prozentuale Wahrscheinlichkeit, dass Professional erscheint | Prozentsatz | 50 % |
 
------------------------
+---
 ## Disperser
-**Applied to: Impostors**\
-Disperser is a button modifier that gives the impostors the ability to teleport every player to a random vent
+**Angewandt auf: Impostors**\
+Disperser ist ein Button-Modifier, der den Impostors die Fähigkeit gibt, jeden Spieler zu einem zufälligen Vent zu teleportieren.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Disperser | The percentage probability of Disperser appearing | Percentage | 50% |
+| Disperser | Die prozentuale Wahrscheinlichkeit, dass Disperser erscheint | Prozentsatz | 50 % |
 
------------------------
+---
 ## Underdog
-**Applied to: Impostors**\
-The Underdog is a modifier with a prolonged kill cooldown.\
-When they are the only remaining Impostor, they will have their kill cooldown shortened.
+**Angewandt auf: Impostors**\
+Der Underdog ist ein Modifier mit einem verlängerten Kill-Cooldown.\
+Wenn er der einzige verbleibende Impostor ist, wird sein Kill-Cooldown verkürzt.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Underdog | The percentage probability of Underdog appearing | Percentage | 50% |
-| Kill Cooldown Bonus | The amount of time added or removed from the Underdog's Kill Cooldown | Time | 5s |
-| Increased Kill Cooldown | Whether the Underdog's Kill Cooldown is Increased when 2+ Imps are alive | Toggle | True |
+| Underdog | Die prozentuale Wahrscheinlichkeit, dass Underdog erscheint | Prozentsatz | 50 % |
+| Kill Cooldown Bonus | Die Zeit, die zum Kill-Cooldown des Underdog hinzugefügt oder von ihm entfernt wird | Zeit | 5s |
+| Increased Kill Cooldown | Ob der Kill-Cooldown des Underdog erhöht wird, wenn 2+ Impostors am Leben sind | Umschalter | True |
 
------------------------
+---
 ## Double Shot
-**Applied to: Impostors**\
-Double Shot is a modifier which grants the impostor an extra life when assassinating.\
-Once they use their life they are indicated with a red flash\
-and can no longer guess the person who they guessed wrong for the remainder of that meeting.
+**Angewandt auf: Impostors**\
+Double Shot ist ein Modifier, der dem Impostor ein zusätzliches Leben beim Attentat gewährt.\
+Sobald sie ihr Leben verbraucht haben, wird dies durch einen roten Blitz angezeigt\
+und sie können die Person, die sie falsch geraten haben, für den Rest des Meetings nicht mehr erraten.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Double Shot | The percentage probability of Double Shot appearing | Percentage | 50% |
+| Double Shot | Die prozentuale Wahrscheinlichkeit, dass Double Shot erscheint | Prozentsatz | 50 % |
 
------------------------
+---
 ## Ruthless
-**Applied to: Impostors**\
-Ruthless is a modifier that allows the impostor to kill through Medic shields, GA protection, Survivor vests & Veteran alerts.\
-The impostor will still die if the Veteran is on alert.
+**Angewandt auf: Impostors**\
+Ruthless ist ein Modifier, der es dem Impostor ermöglicht, durch Medic-Schilde, GA-Schutz, Survivor-Westen & Veteran-Alarme zu töten.\
+Der Impostor stirbt jedoch weiterhin, wenn der Veteran im Alarmzustand ist.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Ruthless | The percentage probability of Ruthless appearing | Percentage | 50% |
+| Ruthless | Die prozentuale Wahrscheinlichkeit, dass Ruthless erscheint | Prozentsatz | 50 % |
 
------------------------
+---
 ## Confuse
-**Applied to: Impostors**\
-Confuse is a button modifier that allows the impostor to reverse all the crewmates controls.\
+**Angewandt auf: Impostors**\
+Confuse ist ein Button-Modifier, der es dem Impostor ermöglicht, die Steuerung aller Crewmates umzukehren.\
 \
-**NOTE**
-- If a crewmate has the drunk modifier their controls will be reverted to normal temporarily.
+**HINWEIS**
+- Wenn ein Crewmate den Drunk-Modifier hat, wird seine Steuerung vorübergehend normalisiert.
 
-**Game Options**
-| Name | Description | Type | Default |
+**Spieleinstellungen**
+| Name | Beschreibung | Typ | Standard |
 |----------|:-------------:|:------:|:------:|
-| Confuse | The percentage probability of Confuse appearing | Percentage | 50% |
-| Confuse Cooldown | The cooldown of the Confuse ability | Time | 30s |
-| Confuse Duration | The duration of the Confuse ability | Time | 5s |
+| Confuse | Die prozentuale Wahrscheinlichkeit, dass Confuse erscheint | Prozentsatz | 50 % |
+| Confuse Cooldown | Der Cooldown der Confuse-Fähigkeit | Zeit | 30s |
+| Confuse Duration | Die Dauer der Confuse-Fähigkeit | Zeit | 5s |
