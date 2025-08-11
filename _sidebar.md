@@ -12,4 +12,4 @@
 
 ## 🛠️ Modifikatoren
 
-- [🧪 Modifiers (WIP)](Modifiers-(Work-in-Progress))
+- [🧪 Modifiers (WIP)](modifiers)
