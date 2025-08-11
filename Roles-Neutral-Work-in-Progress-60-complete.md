@@ -1,4 +1,3 @@
-Ich habe den Text wie gewünscht übersetzt, wobei der englische Originalname der Rolle beibehalten und die deutsche Übersetzung in Klammern hinzugefügt wurde.
 
 ---
 
